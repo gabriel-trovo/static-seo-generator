@@ -1,0 +1,108 @@
+{
+  "_note": "Fictitious demo data. Lumen Physio does not exist; names, addresses, phone numbers and prices are invented.",
+  "site": {
+    "name": "Lumen Physio",
+    "base_url": "https://www.example.com",
+    "language": "en-IE",
+    "currency": "EUR",
+    "tagline": "Physiotherapy that gets you moving again",
+    "description": "Lumen Physio is a physiotherapy practice with clinics in Dublin, Cork and Galway, treating sports injuries, back and neck pain and post-surgery recovery.",
+    "phone": "+353 1 555 0100",
+    "email": "hello@example.com",
+    "updated": "2026-12-01"
+  },
+  "services": [
+    {
+      "slug": "sports-injury-rehab",
+      "name": "Sports injury rehab",
+      "summary": "Assessment and progressive loading for sprains, strains and overuse injuries, with a written return-to-sport plan.",
+      "body": [
+        "Most sports injuries heal faster with the right amount of load at the right time. Your first session is a full assessment: how the injury happened, what movements hurt, and what your sport asks of the injured area.",
+        "From there you get a staged plan with clear criteria for moving on, so you know when it is safe to jog, sprint or return to contact instead of guessing from a calendar."
+      ],
+      "faq": [
+        ["Do I need a referral?", "No. You can book directly. If your health insurer asks for a referral to reimburse you, we will tell you before the first session."],
+        ["How many sessions will I need?", "A mild ankle sprain often takes two or three sessions. Tendon problems usually need a longer plan, reviewed every few weeks."]
+      ]
+    },
+    {
+      "slug": "back-and-neck-pain",
+      "name": "Back and neck pain",
+      "summary": "Hands-on treatment and a short daily routine for acute and persistent back or neck pain.",
+      "body": [
+        "Back and neck pain is rarely a sign of damage, but it can stop you working and sleeping. We check for the few causes that need a doctor, then focus on what settles your pain and what brings it on.",
+        "Treatment combines manual therapy for short-term relief with a routine you can do in ten minutes a day. Desk workers also get a workstation review."
+      ],
+      "faq": [
+        ["Should I get a scan first?", "Usually not. Scans often show changes that are normal for your age and unrelated to the pain. We refer you for imaging only when the assessment points to it."],
+        ["Is it safe to exercise with back pain?", "In most cases, yes, and it speeds recovery. We show you which movements to keep and which to pause for now."]
+      ]
+    },
+    {
+      "slug": "post-surgery-rehabilitation",
+      "name": "Post-surgery rehabilitation",
+      "summary": "Rehabilitation after knee, hip and shoulder surgery, following your surgeon's protocol.",
+      "body": [
+        "After surgery the first weeks decide how much movement and strength you get back. We work from your surgeon's protocol and send them a progress note at each stage.",
+        "Sessions cover swelling and scar management, range of movement, strength and, later, the specific tasks you need for work or sport."
+      ],
+      "faq": [
+        ["When should I start after surgery?", "Follow your surgeon's instructions. For most knee and hip replacements, outpatient physiotherapy starts within two weeks of discharge."],
+        ["Do you contact my surgeon?", "Yes, with your consent. We send a short progress note after the first session and whenever the plan changes."]
+      ]
+    },
+    {
+      "slug": "running-gait-analysis",
+      "name": "Running gait analysis",
+      "summary": "Video analysis of your running form on a treadmill, with two or three changes to try.",
+      "body": [
+        "We film you from the side and behind at your normal pace, then review the footage with you frame by frame. The aim is not a perfect style but a small change that reduces load on a sore area.",
+        "You leave with the video, the cues to practise and a plan for introducing them over four weeks."
+      ],
+      "faq": [
+        ["What should I bring?", "Your usual running shoes, including an older pair if you have one, and shorts so we can see your knees."],
+        ["Is this useful if I am not injured?", "It can be, particularly before increasing mileage for a race. If nothing needs changing, we will say so."]
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "slug": "dublin",
+      "city": "Dublin",
+      "address": "14 Example Quay, Dublin 2",
+      "postal_code": "D02 XY00",
+      "hours": "Mon to Fri 07:30 to 20:00, Sat 09:00 to 14:00",
+      "intro": "The Dublin clinic is a five-minute walk from Tara Street station and has a full-length treadmill room and a small gym for later-stage rehab.",
+      "geo": [53.3478, -6.2551]
+    },
+    {
+      "slug": "cork",
+      "city": "Cork",
+      "address": "3 Sample Parade, Cork",
+      "postal_code": "T12 AB00",
+      "hours": "Mon to Fri 08:00 to 19:00",
+      "intro": "The Cork clinic is on the ground floor with step-free access, which suits patients in the first weeks after hip or knee surgery.",
+      "geo": [51.8979, -8.4706]
+    },
+    {
+      "slug": "galway",
+      "city": "Galway",
+      "address": "22 Placeholder Road, Salthill, Galway",
+      "postal_code": "H91 CD00",
+      "hours": "Tue to Sat 08:30 to 18:00",
+      "intro": "The Galway clinic is beside the Salthill promenade and runs outdoor return-to-running sessions when the weather allows.",
+      "geo": [53.2599, -9.0763]
+    }
+  ],
+  "offers": [
+    {"service": "sports-injury-rehab", "location": "dublin", "price_from": 75, "minutes": 45, "lead": "Aoife Byrne", "note": "Early appointments from 07:30 suit people training before work, and the gym on site means late-stage strength work happens in the same building."},
+    {"service": "sports-injury-rehab", "location": "cork", "price_from": 68, "minutes": 45, "lead": "Darragh Lynch", "note": "Darragh works with two local hurling clubs, so hamstring and groin injuries make up much of the Cork caseload."},
+    {"service": "sports-injury-rehab", "location": "galway", "price_from": 68, "minutes": 45, "lead": "Niamh Folan", "note": "Return-to-running sessions take place on the promenade, where a flat measured kilometre makes pacing easy to control."},
+    {"service": "back-and-neck-pain", "location": "dublin", "price_from": 75, "minutes": 45, "lead": "Conor Walsh", "note": "Lunchtime slots are held back for office workers nearby, and the workstation review can be done over a video call from your desk."},
+    {"service": "back-and-neck-pain", "location": "cork", "price_from": 68, "minutes": 45, "lead": "Sinead Murphy", "note": "Sinead runs a small weekly class for persistent low back pain, limited to six people, which you can join after your individual sessions."},
+    {"service": "post-surgery-rehabilitation", "location": "cork", "price_from": 72, "minutes": 60, "lead": "Darragh Lynch", "note": "Step-free access and parking at the door make Cork the clinic we suggest for the first six weeks after a joint replacement."},
+    {"service": "post-surgery-rehabilitation", "location": "dublin", "price_from": 80, "minutes": 60, "lead": "Aoife Byrne", "note": "Aoife sees mostly shoulder and ACL reconstructions and coordinates directly with the surgical teams at nearby hospitals."},
+    {"service": "running-gait-analysis", "location": "dublin", "price_from": 110, "minutes": 60, "lead": "Conor Walsh", "note": "The treadmill room has two fixed cameras and a floor marker grid, so repeat visits can be compared like for like."},
+    {"service": "running-gait-analysis", "location": "galway", "price_from": 95, "minutes": 60, "lead": "Niamh Folan", "note": "Analysis is done on the treadmill first and then repeated outdoors on the promenade, because some runners move differently on the road."}
+  ]
+}
