@@ -1,0 +1,16 @@
+[project]
+name = "static-seo-generator"
+version = "0.1.0"
+description = "Build a multi-page static site from one JSON file, with SEO checks that run against the output."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Gabriel Trovó" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
